@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://wbs21.github.io/brickstep/</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -28,14 +28,44 @@
     </image:image>
   </url>
   <url>
+    <loc>https://wbs21.github.io/brickstep/how-to-open-io-files-on-iphone.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://wbs21.github.io/brickstep/assets/02-part-selection-iphone-web.jpg</image:loc>
+      <image:title>Opening a BrickLink Studio .io model on iPhone in BrickStep</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://wbs21.github.io/brickstep/best-ldraw-viewer-ipad.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://wbs21.github.io/brickstep/assets/01-viewer-web.jpg</image:loc>
+      <image:title>LDraw, LDR, MPD, and MOC model viewer on iPad</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://wbs21.github.io/brickstep/how-to-view-mpd-files-on-iphone.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://wbs21.github.io/brickstep/assets/01-viewer-iphone-web.jpg</image:loc>
+      <image:title>Viewing an LDraw MPD model on iPhone in BrickStep</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://wbs21.github.io/brickstep/support.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://wbs21.github.io/brickstep/privacy.html</loc>
-    <lastmod>2026-11-26</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
